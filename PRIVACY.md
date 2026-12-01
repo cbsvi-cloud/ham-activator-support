@@ -107,3 +107,25 @@ L'utente mantiene il controllo delle copie esportate o condivise di tali informa
 Per domande relative alla presente informativa sulla privacy o a HAM ACTIVATOR:
 
 Email: cbs.stefano.berno@gmail.com
+
+---
+
+## USB Transfer Pro e HAM ACTIVATOR Antenna Calc — Italiano
+
+Ultimo aggiornamento: 1 dicembre 2026.
+
+**USB Transfer Pro.** L’app elabora localmente i contenuti che autorizzi, tra cui foto, video, file, contatti e calendari, in base alle funzioni che scegli. L’analisi per duplicati e foto simili si svolge sul dispositivo. I backup possono contenere i dati e le impostazioni selezionati e vengono cifrati prima di essere scritti nella destinazione scelta. I file e i backup che esporti o copi restano sotto il tuo controllo. L’eventuale accesso a servizi come iCloud dipende dalle impostazioni di sistema e dalla posizione che scegli in File o Foto. Face ID può autorizzare l’uso delle credenziali salvate nel Portachiavi. L’app non riceve i dati biometrici.
+
+**HAM ACTIVATOR Antenna Calc.** I calcoli, le misure e i progetti sono elaborati localmente. Puoi scegliere una foto come riferimento per valutare l’area di installazione. L’app usa la foto per mostrarti un’anteprima sul dispositivo. I progetti salvati restano sul dispositivo fino a quando li elimini. Se scegli di esportare, condividere o aprire una fonte esterna, la destinazione scelta gestisce i dati secondo le proprie condizioni.
+
+Per entrambe le app, lo sviluppatore non utilizza i dati per pubblicità o tracciamento e non li riceve dai flussi locali. La prova gratuita e l’acquisto facoltativo sono gestiti da Apple tramite App Store e StoreKit. Le app non ricevono i dati della carta o le informazioni bancarie. Per domande o richieste relative alla privacy puoi usare il contatto già indicato sopra.
+
+## USB Transfer Pro and HAM ACTIVATOR Antenna Calc — English
+
+Last updated: December 1, 2026.
+
+**USB Transfer Pro.** The app processes the content you authorize on your device, including photos, videos, files, contacts, and calendars, according to the features you choose. Duplicate and photo-similarity analysis runs on the device. Backups can include your selected data and settings and are encrypted before being written to your chosen destination. Files and backups you export or copy remain under your control. Access to services such as iCloud depends on your system settings and your choice in Files or Photos. Face ID may authorize use of credentials saved in Keychain. The app does not receive biometric data.
+
+**HAM ACTIVATOR Antenna Calc.** Calculations, measurements, and projects are processed locally. You can select a photo as a reference for evaluating an installation area. The app uses that photo to display a preview on your device. Saved projects remain on your device until you delete them. If you choose to export, share, or open an external reference, your selected destination handles data under its own terms.
+
+For both apps, the developer does not use data for advertising or tracking and does not receive data from these local workflows. Apple handles the free trial and optional purchase through the App Store and StoreKit. The apps do not receive card or banking details. For privacy questions or requests, use the contact already listed above.
