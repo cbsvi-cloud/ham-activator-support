@@ -40,7 +40,7 @@ Le chiavi e la configurazione R2 vengono conservate nel Portachiavi del disposit
 
 ### Versione Free e Premium
 
-Free e Premium usano le funzioni locali abilitate dalla build e dall’entitlement. Premium è determinato da un acquisto StoreKit o da un entitlement valido; l’app non riceve dati della carta. Nella versione destinata alla pubblicazione, l’eventuale pubblicità sarà limitata alla versione Free e Premium non dovrà ricevere richieste pubblicitarie.
+Free e Premium usano le funzioni locali abilitate dalla build e dall’entitlement. Premium è determinato da un acquisto StoreKit o da un entitlement valido; l’app non riceve dati della carta. Nella build esaminata la pubblicità è limitata alla versione Free e Premium non riceve richieste pubblicitarie.
 
 ### AdMob, banner, interstitial e annunci con premio — funzionalità implementate
 
@@ -108,7 +108,7 @@ R2 keys and configuration are stored in the device Keychain. A private bucket an
 
 ### Free and Premium versions
 
-Free and Premium use the local features enabled by the build and entitlement. Premium is determined by a StoreKit purchase or valid entitlement; the app does not receive card details. In the release version, any advertising will be limited to Free and Premium should not receive ad requests.
+Free and Premium use the local features enabled by the build and entitlement. Premium is determined by a StoreKit purchase or valid entitlement; the app does not receive card details. In the examined build, advertising is limited to Free and Premium makes no ad requests.
 
 ### AdMob, banners, interstitials and rewarded ads — implemented features
 
