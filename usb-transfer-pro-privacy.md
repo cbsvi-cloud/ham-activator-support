@@ -16,7 +16,7 @@ Abbiamo verificato il progetto di USB Transfer Pro. La versione esaminata tratta
 
 La versione verificata usa StoreKit per determinare l’accesso Free/Premium e può conservare impostazioni e credenziali tecniche nel Portachiavi iOS. Non riceviamo dati della carta né dati biometrici. Face ID o Touch ID possono soltanto autorizzare l’uso di credenziali sul dispositivo.
 
-**Stato pubblicità verificato:** nel codice esaminato non risultano integrati Google Mobile Ads, AdMob, UMP o una richiesta ATT. Questa versione quindi non mostra banner, interstitial o annunci con premio e non richiede il consenso al tracciamento pubblicitario. Le sezioni pubblicitarie sotto descrivono il trattamento previsto esclusivamente quando queste componenti saranno effettivamente abilitate nella versione destinata alla pubblicazione.
+**Stato pubblicità verificato:** la Release integra Google Mobile Ads, UMP e ATT quando applicabile. La versione Free mostra banner adattivi, può mostrare interstitial al massimo uno ogni 10 minuti e offre annunci con premio esclusivamente volontari. Premium non effettua richieste pubblicitarie. Trasferimenti, copie, backup, gestione file e ascolto musicale non mostrano pubblicità.
 
 ### Dati e funzioni
 
@@ -42,17 +42,17 @@ Le chiavi e la configurazione R2 vengono conservate nel Portachiavi del disposit
 
 Free e Premium usano le funzioni locali abilitate dalla build e dall’entitlement. Premium è determinato da un acquisto StoreKit o da un entitlement valido; l’app non riceve dati della carta. Nella versione destinata alla pubblicazione, l’eventuale pubblicità sarà limitata alla versione Free e Premium non dovrà ricevere richieste pubblicitarie.
 
-### AdMob, banner, interstitial e annunci con premio — funzionalità previste
+### AdMob, banner, interstitial e annunci con premio — funzionalità implementate
 
-Dopo l’integrazione effettiva di Google Mobile Ads, la versione Free potrà mostrare banner, interstitial e annunci con premio. Gli interstitial e gli annunci con premio dovranno essere richiesti solo nei punti previsti dall’app e non durante trasferimenti, copie, backup o gestione dei file. Premium non dovrà ricevere richieste pubblicitarie.
+La versione Free implementa banner adattivi con aggiornamento configurato a 60 secondi, interstitial con un intervallo minimo di 10 minuti e annunci con premio solo dopo una scelta esplicita dell’utente. L’annuncio premio per la musica concede 60 minuti di ascolto; quello per i duplicati concede una scansione completa, compresa l’eventuale eliminazione confermata. Il tempo musicale residuo viene conservato localmente. Nessuna pubblicità viene mostrata durante trasferimenti, copie, backup, gestione dei file o ascolto musicale. Premium non visualizza annunci e non effettua richieste pubblicitarie.
 
 In base alla configurazione e al consenso, Google potrà trattare indirizzo IP, identificatori pubblicitari o del dispositivo, interazioni con gli annunci, dati diagnostici, informazioni sull’app e segnali antifrode. L’indirizzo IP può essere usato per stimare una posizione approssimativa.
 
-Questa sezione diventerà effettiva solo quando SDK, identificativo AdMob e unità pubblicitarie saranno realmente presenti nella build. Prima dell’invio in revisione il testo dovrà essere ricontrollato rispetto alla configurazione finale.
+La Release usa l’identificativo AdMob e le unità pubblicitarie configurate dal titolare. Durante il collaudo vengono usati gli identificativi di test; gli identificativi reali sono riservati alla Release.
 
 ### GDPR, UMP e ATT
 
-Quando le richieste pubblicitarie richiederanno il consenso, l’app userà Google User Messaging Platform (UMP) per aggiornare e presentare le scelte GDPR e le altre scelte richieste dalla normativa applicabile. Il consenso potrà essere negato o revocato.
+L’app aggiorna il consenso tramite Google User Messaging Platform (UMP) e presenta le scelte GDPR, privacy USA e le altre scelte richieste dalla normativa applicabile. Il consenso può essere negato, modificato o revocato dalle opzioni privacy disponibili nelle impostazioni.
 
 Se necessario, Apple App Tracking Transparency (ATT) sarà richiesto prima dell’uso di dati per il tracciamento consentito da iOS. La scelta ATT può essere modificata in Impostazioni > Privacy e sicurezza > Tracciamento. Quando disponibili nella build, le opzioni privacy UMP consentiranno di rivedere o revocare le scelte pubblicitarie.
 
@@ -110,19 +110,19 @@ R2 keys and configuration are stored in the device Keychain. A private bucket an
 
 Free and Premium use the local features enabled by the build and entitlement. Premium is determined by a StoreKit purchase or valid entitlement; the app does not receive card details. In the release version, any advertising will be limited to Free and Premium should not receive ad requests.
 
-### AdMob, banners, interstitials and rewarded ads — planned features
+### AdMob, banners, interstitials and rewarded ads — implemented features
 
-After Google Mobile Ads is actually integrated, the Free version may show banners, interstitials and rewarded ads. Interstitials and rewarded ads should be requested only at the points provided by the app and not during transfers, copies, backups or file management. Premium should not receive ad requests.
+The Free version implements adaptive banners with a configured 60-second refresh, interstitials with a minimum 10-minute interval, and rewarded ads only after an explicit user choice. The music reward grants 60 minutes of listening; the duplicate reward grants one complete scan, including any confirmed deletion. Remaining music time is stored locally. No advertising is shown during transfers, copies, backups, file management or music playback. Premium shows no ads and makes no ad requests.
 
 Depending on configuration and consent, Google may process IP address, advertising or device identifiers, ad interactions, diagnostics, app information and anti-fraud signals. IP address may be used to estimate approximate location.
 
-This section becomes effective only when the SDK, AdMob application identifier and ad units are actually present in the build. Before review submission, the text must be checked against the final configuration.
+The Release uses the AdMob application identifier and ad units configured by the controller. Test identifiers are used during testing; production identifiers are reserved for Release.
 
 ### GDPR, UMP and ATT
 
-When advertising requests require consent, the app will use Google User Messaging Platform (UMP) to update and present GDPR choices and other choices required by applicable law. Consent may be refused or withdrawn.
+The app updates consent through Google User Messaging Platform (UMP) and presents GDPR, US privacy and other choices required by applicable law. Consent may be refused, changed or withdrawn through the privacy options available in Settings.
 
-If necessary, Apple App Tracking Transparency (ATT) will be requested before using data for tracking permitted by iOS. The ATT choice can be changed in Settings > Privacy & Security > Tracking. Where available in the build, UMP privacy options will allow advertising choices to be reviewed or withdrawn.
+Apple App Tracking Transparency (ATT) is requested when applicable before using data for tracking permitted by iOS. The ATT choice can be changed in Settings > Privacy & Security > Tracking. The UMP privacy options in Settings allow advertising choices to be reviewed or withdrawn.
 
 Google describes its processing in [Privacy & Terms](https://policies.google.com/privacy) and [How Google uses information](https://policies.google.com/technologies/partner-sites).
 
