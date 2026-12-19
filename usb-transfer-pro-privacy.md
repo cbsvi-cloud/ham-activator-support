@@ -84,7 +84,7 @@ We reviewed the USB Transfer Pro project. The examined version processes locally
 
 The reviewed version uses StoreKit to determine Free/Premium access and may store technical settings and credentials in the iOS Keychain. We do not receive card details or biometric data. Face ID or Touch ID may authorize use of credentials on the device only.
 
-**Verified advertising status:** the reviewed source does not contain Google Mobile Ads, AdMob, UMP or an ATT request. This version therefore does not show banners, interstitials or rewarded ads and does not request advertising-tracking consent. The advertising sections below describe the planned processing only when these components are actually enabled in the release version.
+**Verified advertising status:** the Release integrates Google Mobile Ads, UMP and ATT where applicable. The Free version displays adaptive banners, may display at most one interstitial every 10 minutes, and offers rewarded ads only after an explicit user choice. Premium makes no ad requests. No advertising is shown during transfers, copies, backups, file management or music playback.
 
 ### Data and features
 
